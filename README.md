@@ -10,7 +10,7 @@ Blend then uses AniSkip (intro/outro skip), the Discord poster and AniList/MAL p
 without guessing from file names.
 
 ## Use
-1. Download `SeasonFolders.zip` from [Releases](../../releases/latest), unzip it and run `SeasonFolders.exe`. It is one file and needs nothing installed. If SmartScreen warns, click **More info > Run anyway** (the exe is unsigned).
+1. Download `SeasonFolders.exe` from [Releases](../../releases/latest) and double-click it. It is one file and needs nothing installed or unzipped. If SmartScreen warns, click **More info > Run anyway** (the exe is unsigned).
    Or build it yourself: run `build.bat` (only Windows is needed; it uses the C# compiler that ships with it) and open `build\SeasonFolders.exe`.
 2. Pick AniList or MyAnimeList, type your username, pick the library folder (default `Videos\Anime`).
 3. **Get my list**, untick anything you don't want, **Create folders**.
