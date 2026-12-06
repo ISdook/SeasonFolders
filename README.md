@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" width="220" alt="Season Folders, a helper tool for Blend"></p>
+
 # Season Folders for Blend
 
 An unofficial helper tool for **[Blend](https://github.com/iiiPingo/blend)**, the fast, minimal video player for Windows with AniSkip.
