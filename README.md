@@ -1,6 +1,7 @@
-<p align="center"><img src="docs/banner.png" width="220" alt="Season Folders, a helper tool for Blend"></p>
-
-# Season Folders for Blend
+<p align="center"><img src="docs/logo.png" width="96" alt="Season Folders logo"></p>
+<h1 align="center">Season Folders</h1>
+<p align="center">A helper tool for <a href="https://github.com/iiiPingo/blend">Blend</a>: one folder for every anime you are watching this season.</p>
+<p align="center"><a href="../../releases/latest"><b>Download the latest release</b></a></p>
 
 An unofficial helper tool for **[Blend](https://github.com/iiiPingo/blend)**, the fast, minimal video player for Windows with AniSkip.
 

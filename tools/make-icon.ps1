@@ -1,4 +1,4 @@
-# Draws icon.ico (PNG frames, 16..256 px): Blend-style accent tile with a folder and a play mark.
+# Draws icon.ico (PNG frames, 16..256 px) and docs\logo.png (the 256 px frame): Blend-style accent tile with a folder and a play mark.
 # Run from the project folder: powershell -File tools\make-icon.ps1
 Add-Type -AssemblyName System.Drawing
 $sizes = 16, 24, 32, 48, 64, 128, 256
@@ -36,7 +36,6 @@ foreach ($f in $frames) {
 }
 foreach ($f in $frames) { $w.Write($f[1]) }
 [IO.File]::WriteAllBytes((Join-Path (Get-Location) 'icon.ico'), $out.ToArray())
-# a preview sheet of the biggest frame next to the small ones, for a quick look
-$prev = New-Object Drawing.Bitmap 420, 270; $pg = [Drawing.Graphics]::FromImage($prev); $pg.Clear([Drawing.Color]::FromArgb(32, 32, 32))
-$x = 10; foreach ($f in $frames) { if ($f[0] -eq 256) { $im = [Drawing.Image]::FromStream((New-Object IO.MemoryStream (, $f[1]))); $pg.DrawImage($im, 10, 7, 256, 256) } elseif ($f[0] -ge 16 -and $f[0] -le 128) { $im = [Drawing.Image]::FromStream((New-Object IO.MemoryStream (, $f[1]))); $pg.DrawImage($im, 285, [Math]::Max(10, 270 - 10 - $f[0] - 0) - 0, $f[0], $f[0]) } }
-$prev.Save((Join-Path $env:TEMP 'sf-icon-preview.png'))
+# the README logo: the biggest frame as a plain PNG
+New-Item -ItemType Directory -Force (Join-Path (Get-Location) 'docs') | Out-Null
+[IO.File]::WriteAllBytes((Join-Path (Get-Location) 'docs\logo.png'), ($frames | ? { $_[0] -eq 256 })[1])
